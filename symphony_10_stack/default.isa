@@ -56,7 +56,7 @@ set_events %a(register)
 # (31337_13343530122441, `Set event setting to %a.`)
 
 set_events %a:U16(immediate)
-00000101 00000000 aaaaaaaa aaaaaaaa
+00010101 00000000 aaaaaaaa aaaaaaaa
 # (31337_72404587367554, `Set event settings %a.`)
 
 time_0 %a(register)

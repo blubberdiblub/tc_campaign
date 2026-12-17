@@ -33,7 +33,7 @@ var keypress_index = 0
 
     while i < keypresses.len() {
 
-        add_evant(U8 (keypresses[i] >> 24), U24 keypresses[i])
+        add_event(U8 (keypresses[i] >> 24), U24 keypresses[i])
 
         i += 1
 

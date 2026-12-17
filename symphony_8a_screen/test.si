@@ -370,7 +370,7 @@ def check_output(cycle: Int, input: Input, output: Output) TestResult {
 
     }
 
-    if cycle > 45000 {
+    if cycle > 360_000 {
         return win
     }
 

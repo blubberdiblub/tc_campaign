@@ -1,0 +1,26 @@
+kind = sequential
+size = 255
+immutable_isa = true
+no_score = true
+copy_solution_to_level = ["symphony_9_aliases"]
+shared_data_folder = "symphony"
+title = (31337_81803776592180, `Counter value`)
+dialogue = [
+  (mentor_centered, (31337_47197846748169, `In this level we add an instuction that lets us read the counter. This is the updated list of IO instructions:
+[left]
+
+[b]Index  Name       Operands      Description[/b]
+  0    nop        Do nothing
+  1    in         dest         Input
+  2    out        src_B        Output
+  3    screen     src_A, src_B Set screen setting
+  4    read_event dest         Read event value
+  5    set_events src_B        Set event settings
+  6    time_0     dest         Read lower 32 time bits
+  7    time_1     dest         Read upper 32 time bits
+  8    counter    dest         Read counter value
+
+Read the value of the Counter custom component you built earlier and store the value in [highlight]dest[/highlight].
+[/left]
+`))
+]

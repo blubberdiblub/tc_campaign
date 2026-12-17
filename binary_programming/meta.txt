@@ -5,10 +5,47 @@ copy_solution_to_level = ["assembly_programming"]
 immutable_isa = true
 title = (31337_47348572622406, `Punchcard Programming`)
 dialogue = [
-  (mentor_centered, (31337_35877580485177, `Since both you and the dolphin built a computer, the competition for who gets to represent Earth at the Galactic Federation will go on until one of you drops out. 
+  (mentor_centered, (31337_35877580485177, `Since both you and the dolphin built a computer, the competition for who gets to represent Earth at the Galactic Federation will go on until one of you drops out.
 
 The next milestone is writing a program to solve the maze.`)),
   (mentor_centered, (31337_23659479615536, `Now that you have built your first computer it is time to learn how to program it.`)),
   (mentor_centered, (31337_12002017150690, `Click on the "Edit" button on the "Program" component to start punchcard programming your computer. Your computer should read an input, add 5 to it and output it again.`)),
+  (mentor_left, (31337_12580723750642, `[b]Overture cheat sheet[/b]
+
+The 2 left most bits determine the [color=#ff9800]mode[/color], the 6 right most bits are the [color=#ff6680]data[/color], which mean different things depending on the mode:
+[color=#ff9800]mm[/color][color=#ff6680]dddddd[/color]
+
+The four modes are as follows:
+[color=#ff9800]00[/color] Immediate
+[color=#ff9800]01[/color] ALU
+[color=#ff9800]10[/color] Move
+[color=#ff9800]11[/color] Condition
+
+[b][color=#ff9800]00[/color] Immediate mode[/b]
+This mode moves a consstant to r0. [color=#ff6680]Data[/color] is interpreted as the constant.
+
+[b][color=#ff9800]01[/color] ALU[/b]
+This mode computes an instruction on r1 and r2 and stores the result in r3. The right most three bits of [color=#ff6680]data[/color] selects the instruction:
+[color=#ff6680]000[/color] NAND
+[color=#ff6680]001[/color] OR
+[color=#ff6680]010[/color] AND
+[color=#ff6680]011[/color] NOR
+[color=#ff6680]100[/color] ADD
+[color=#ff6680]101[/color] SUB
+
+[b][color=#ff9800]10[/color] Move[/b]
+This mode moves a value from register to another. The right most 3 bits of the [color=#ff6680]data[/color] is the source and the left most the destination.
+
+[b][color=#ff9800]11[/color] Condition[/b]
+This mode overwrites the counter with r0 if the value in r3 matches the condition. The right most 3 bits of [color=#ff6680]data[/color] is the condition:
+[color=#ff6680]000[/color] Never
+[color=#ff6680]001[/color] Always
+[color=#ff6680]010[/color] If r3 = 0
+[color=#ff6680]011[/color] If r3 ≠ 0
+[color=#ff6680]100[/color] If r3 < 0
+[color=#ff6680]101[/color] If r3 ≥ 0
+[color=#ff6680]110[/color] If r3 ≤ 0
+[color=#ff6680]111[/color] If r3 > 0
+`)),
   (overture)
 ]

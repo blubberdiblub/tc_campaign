@@ -1,0 +1,5 @@
+[table size=33]
+"",          "mov %a, %b", (31337_24139176046494, `is equivalent to`),  " or %a, zr, %b"
+"",          "neg %a, %b", (31337_38658821621062, `is equivalent to`),  "sub %a, zr, %b"
+"",          "not %a, %b", (31337_38444644552988, `is equivalent to`),  "nor %a, zr, %b"
+[/table]

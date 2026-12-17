@@ -1,0 +1,34 @@
+kind = sequential
+size = 255
+immutable_isa = true
+no_score = true
+unlocks_components = [com_input_event, com_push_button]
+copy_solution_to_level = ["symphony_8c_time"]
+unlocks_pages = ["Circuits/Input events"]
+shared_data_folder = "symphony"
+title = (31337_62398469282541, `Input events`)
+dialogue = [
+  (mentor_centered, (31337_78815436348546, `This level adds the "Input events" component, place it on top of the screen. This component allows Symphony to capture keyboard and mouse input.`)),
+  (mentor_centered, (31337_35908986398119, `We need two new IO instructions to use this component, this is the updated list:
+[left]
+
+[b]Index  Name       Operands      Description[/b]
+  0    nop        Do nothing
+  1    in         dest         Input
+  2    out        src_B        Output
+  3    screen     src_A, src_B Set screen setting
+  4    read_event dest         Read event value
+  5    set_events src_B        Set event mode
+
+[b]read_event[/b]
+The event component has two output pins, "Event type" (8 bit) and "Event value" (24 bits). Concatenate them into a single 32 bit value (the concatenate component is good for this), like so:
+T = Type
+V = Value
+[highlight]TTTTTTTT VVVVVVVV VVVVVVVV VVVVVVVV[/highlight]
+
+Store the result in the [highlight]dest[/highlight] operand.
+
+[b]set_events[/b]
+Enable the "Store setting" pin and send operand [highlight]B[/highlight] to the "Setting value" pin.
+`))
+]

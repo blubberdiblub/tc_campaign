@@ -15,32 +15,6 @@ var saved_time = 0
 var screen_setting = array(<Int>, 8)
 screen_setting[2] = 16777200
 
-
-const #UP_DOWN    = 0x101
-const #UP_UP      = 0x001
-const #DOWN_DOWN  = 0x103
-const #DOWN_UP    = 0x003
-const #RIGHT_DOWN = 0x102
-const #RIGHT_UP   = 0x002
-
-
-var keypresses = [#DOWN_DOWN, #DOWN_UP, #RIGHT_DOWN, #RIGHT_UP, #DOWN_DOWN, #DOWN_UP, #RIGHT_DOWN, #RIGHT_UP, #RIGHT_DOWN, #RIGHT_UP, #UP_DOWN, #UP_UP, #RIGHT_DOWN, #RIGHT_UP, #RIGHT_DOWN, #RIGHT_UP, #UP_DOWN, #UP_UP, #RIGHT_DOWN, #RIGHT_UP, #RIGHT_DOWN, #RIGHT_UP, #DOWN_DOWN, #DOWN_UP]
-var keypress_index = 0
-
-{
-
-    var i = 0
-
-    while i < keypresses.len() {
-
-        add_keyboard_value(Bool (keypresses[i] >> 8), U8 keypresses[i])
-
-        i += 1
-
-    }
-
-}
-
 {
     // Copy assembled code to RAM
 
@@ -83,14 +57,15 @@ def retire_instruction(instruction: Int, input: Int, output_enabled: Bool, outpu
 
         case #OP_IO {
 
-            const #NOP      = 0
-            const #INPUT    = 1
-            const #OUTPUT   = 2
-            const #KEYBOARD = 3
-            const #SCREEN   = 4
-            const #TIME_0   = 5
-            const #TIME_1   = 6
-            const #COUNTER  = 7
+            const #NOP        = 0
+            const #INPUT      = 1
+            const #OUTPUT     = 2
+            const #SCREEN     = 3
+            const #READ_EVENT = 4
+            const #SET_EVENTS = 5
+            const #TIME_0     = 6
+            const #TIME_1     = 7
+            const #COUNTER    = 8
 
             switch opcode & 0xf
                 case #INPUT    { registers[dest] = U32 input }
@@ -111,15 +86,9 @@ def retire_instruction(instruction: Int, input: Int, output_enabled: Bool, outpu
                     }
 
                 }
-                case #KEYBOARD {
-                    if keypress_index < keypresses.len() {
-                        registers[dest] = U32 keypresses[keypress_index]
-                        keypress_index += 1
-                    } else {
-                        registers[dest] = 0
-                    }
+                case #SCREEN   {
+                    screen_setting[a_value] = Int b_value
                 }
-                case #SCREEN   { screen_setting[a_value] = Int b_value }
                 case #TIME_0   {
                     saved_time = get_last_time()
                     registers[dest] = U32 saved_time

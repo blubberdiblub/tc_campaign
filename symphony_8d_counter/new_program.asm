@@ -1,10 +1,14 @@
 
+
 /*  Jump table initialisation
 
     r1: sprite id
     r2: pointer address
     r3: pointer value
 */
+
+counter r2
+counter r2 ; test counter instruction
 
 ; sprite_empty
 add r1, zr, 0
@@ -161,7 +165,7 @@ game_loop:
     r3 = keyboard event
     r4 = jump address
 */
-keyboard r1
+read_event r1
 and r2, r1, 0x00FF
 and r3, r1, 0x0100
 
@@ -1197,18 +1201,26 @@ U32 0 ; (31337_50069163371185, `ghost left`)
 U32 0 ; (31337_67744627518982, `coin`)
 
 ; (31337_75937352730902, `0.5 second = 500_000_000 nano second = 0x0000_0000_1DCD_6500`)
-ptr_cycle_duration_high: U32 0x0000_0000
-ptr_cycle_duration_low:  U32 0x1DCD_6500
+ptr_cycle_duration_high:
+U32 0x0000_0000
+ptr_cycle_duration_low:
+U32 0x1DCD_6500
 
 ; (31337_10169473219025, `1 second = 1_000_000_000 nano second = 0x0000_0000_3B9A_CA00`)
-; ptr_cycle_duration_high: U32 0x0000_0000
-; ptr_cycle_duration_low:  U32 0x3B9A_CA00
+; ptr_cycle_duration_high:
+; U32 0x0000_0000
+; ptr_cycle_duration_low:
+; U32 0x3B9A_CA00
 
-ptr_timer_robot_next_cycle_high: U32 0x0000_0000
-ptr_timer_robot_next_cycle_low: U32 0x1DCD_6500
+ptr_timer_robot_next_cycle_high:
+U32 0x0000_0000
+ptr_timer_robot_next_cycle_low:
+U32 0x1DCD_6500
 
-ptr_timer_ghost_next_cycle_high: U32 0
-ptr_timer_ghost_next_cycle_low: U32 0x0EE6_B280
+ptr_timer_ghost_next_cycle_high:
+U32 0
+ptr_timer_ghost_next_cycle_low:
+U32 0x0EE6_B280
 
 ptr_state_robot:
 U8 0 ; (31337_61792431057747, `x coord`)

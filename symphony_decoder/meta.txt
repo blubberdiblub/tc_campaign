@@ -6,7 +6,7 @@ copy_solution_to_level = ["symphony_decoder_2"]
 background = 6
 no_score = true
 components_available = [com_static_indexer: 7]
-unlocks_components = [com_static_indexer, com_static_indexer_config, com_static_value, com_static_eval, com_register_word_config, com_delay_line_word_config]
+unlocks_components = [com_static_value, com_static_eval, com_register_word_config, com_delay_line_word_config]
 title = (31337_13883461694525, `Instruction Decoder`)
 dialogue = [
   (mentor_centered, (31337_71911284169222, `
@@ -28,7 +28,7 @@ There are two encodings for Symphony instructions, depending on whether we are u
 
 [color=#bbbbbb]0[/color][color=#ff9800]MM[/color][color=#9966ff]1[/color][color=#ff6680]OOOO[/color] [color=#ffe666]DDDD[/color][color=#66ff99]AAAA[/color] [color=#66ccff]BBBBBBBB BBBBBBBB[/color]
   `)),
-  (mentor_centered, (31337_41138026161536, `Use the static indexer component to solve this level. 
+  (mentor_centered, (31337_41138026161536, `Use the static indexer component to solve this level.
 
 The static indexer component is a special component that allows you to shift certain bits from a wire, without any delay or gates cost. Changing the number on the component will shift bits (positive number shifts to the right). Then click on the component to set the output width.`))
 ]

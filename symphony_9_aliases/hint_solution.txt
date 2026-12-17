@@ -1,0 +1,11 @@
+[text text=(31337_76335062115395, `Copy [b]or[/b], [b]sub[/b] and [b]nor[/b] instruction definitions, replacing %c with %b and %b with 0 in spec.isa`) size=33 y=-50]
+
+[text text="[left]mov %a(register), %b(register)[/left]" size=27 y=10 x=-900]
+[text text="[left]00100001 aaaa0000 0000bbbb 00000000[/left]" size=27 y=50 x=-900]
+
+[text text="[left]neg %a(register), %b(register)[/left]" size=27 y=10 x=-250]
+[text text="[left]00100101 aaaa0000 0000bbbb 00000000[/left]" size=27 y=50 x=-250]
+
+[text text="[left]not %a(register), %b(register)[/left]" size=27 y=10 x=400]
+[text text="[left]00100011 aaaa0000 0000bbbb 00000000[/left]" size=27 y=50 x=400]
+

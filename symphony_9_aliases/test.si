@@ -19,7 +19,7 @@ def check_output(cycle: Int, input: Input, output: Output) TestResult {
         case 1 {
 
             if get_ram_value("Register File", 2 * 4, <U32>) != 0xffffedcb {
-                set_error((31337_83123414679662, `r2 should have had hex value 0xffffedcb.`))
+                set_error((31337_83123414679662, `r2 should have hex value 0xffffedcb.`))
                 return fail
             }
 
@@ -27,7 +27,7 @@ def check_output(cycle: Int, input: Input, output: Output) TestResult {
         case 2 {
 
             if get_ram_value("Register File", 3 * 4, <U32>) != 0x1234 {
-                set_error((31337_67087756287234, `r3 should have had hex value 0x1234`))
+                set_error((31337_67087756287234, `r3 should have hex value 0x1234`))
                 return fail
             }
 

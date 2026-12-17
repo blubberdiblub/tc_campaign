@@ -1,0 +1,16 @@
+kind = combinational
+hint_kind = combinational
+size = 30
+unlocks_components = [com_static_indexer]
+background = 5
+title = (31337_75547045161962, `Static Indexer`)
+components_available = [com_maker_word_2: -1, com_maker_word_4: -1, com_maker_word_8: -1, com_splitter_word_2: -1, com_splitter_word_4: -1, com_splitter_word_8: -1, com_splitter_bit_2: -1, com_splitter_bit_4: -1, com_splitter_bit_8: -1, com_maker_bit_2: -1, com_maker_bit_4: -1, com_maker_bit_8: -1]
+dialogue = [
+  (mentor_centered, (31337_44953105567957, `The input to this level is 16 bits. Take the [color=#87a8c8]10 bits[/color] starting from the third bit and output them. 
+
+If for example the input is 0100[color=#87a8c8]1111101011[/color]00, output only the [color=#87a8c8]1111101011[/color] part.
+`)),
+]
+post_mortem = [
+  (mentor_centered, (31337_77834080100511, `The situation presented in this level, where you need to extract some number of bits from some index is quite common. I am giving you the "Static Indexer" component, use it to easily solve this otherwise tedious issue in later levels.`)),
+]

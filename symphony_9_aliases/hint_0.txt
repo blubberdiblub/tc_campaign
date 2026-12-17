@@ -1,0 +1,2 @@
+[text text=(31337_20402254565114, `These aliases take advantage of register zr always being 0.`) size=33 y=-25]
+[text text=(31337_18516695184256, `What instructions are equivalent to mov, neg and not with constant 0 for one of their operands?`) size=33 y=25]

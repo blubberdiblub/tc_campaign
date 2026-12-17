@@ -14,8 +14,6 @@ var ssd       = array(<U8>, #MAX_SSD)
 var saved_time = 0
 var screen_setting = 0
 
-add_keyboard_value(true, U8 0xff)
-
 def flag_result(a: U32, b: U32) U32 {
 
     let equal = U32 (a == b)

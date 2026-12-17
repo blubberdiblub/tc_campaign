@@ -1,0 +1,29 @@
+kind = sequential
+size = 255
+immutable_isa = true
+no_score = true
+unlocks_components = [com_time, com_halt]
+modify_component_budget = [com_time: -1]
+copy_solution_to_level = ["symphony_8d_counter"]
+shared_data_folder = "symphony"
+title = (31337_88630979872786, `Time`)
+dialogue = [
+  (mentor_centered, (31337_69610147960263, `In this level we add two IO instructions for reading time. This is the updated list of IO instructions:
+[left]
+
+[b]Index  Name       Operands      Description[/b]
+  0    nop        Do nothing
+  1    in         dest         Input
+  2    out        src_B        Output
+  3    screen     src_A, src_B Set screen setting
+  4    read_event dest         Read event value
+  5    set_events src_B        Set event settings
+  6    time_0     dest         Read lower 32 time bits
+  7    time_1     dest         Read upper 32 time bits
+
+First select the new time component from the IO menu and add it to your circuit. The time component outputs the time since 1st of January 1970 in nano seconds, as a 64 bit number. 
+
+Since this architecture only deals with 32 bits, reading the value is split into two instructions. However combining times from two different cycles can produce weird behavior. To avoid this issue, only [highlight]time_0[/highlight] actually reads the time component. It stores the upper half for [highlight]time_1[/highlight] to read later. This means that [highlight]time_1[/highlight] should actually read 0 if [highlight]time_0[/highlight] has not been executed yet.
+
+`))
+]

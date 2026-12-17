@@ -39,30 +39,37 @@ out %a:U16(immediate)
 00010010 00000000 aaaaaaaa aaaaaaaa
 # (31337_15915531259935, `Sends %a to output.`)
 
-keyboard %a(register)
-00000011 aaaa0000 00000000 00000000
-# (31337_27868418224252, `Loads keyboard input and stores it to %a.`)
-
 screen %a(register), %b(register)
-00000100 0000aaaa 0000bbbb 00000000
+00000011 0000aaaa 0000bbbb 00000000
 # (31337_39857449355186, `Stores the value of %b in screen setting %a.`)
 
 screen %a(register), %b:U16(immediate)
-00010100 0000aaaa bbbbbbbb bbbbbbbb
+00010011 0000aaaa bbbbbbbb bbbbbbbb
 # (31337_12835125621741, `Stores the value of %b in screen setting %a.`)
 
+read_event %a(register)
+00000100 aaaa0000 00000000 00000000
+# (31337_76572238832211, `Loads event value and stores it to %a.`)
+
+set_events %a(register)
+00000101 00000000 0000aaaa 00000000
+# (31337_60736805034297, `Set event setting to %a.`)
+
+set_events %a:U16(immediate)
+00000101 00000000 aaaaaaaa aaaaaaaa
+# (31337_12402091312204, `Set event settings %a.`)
+
 time_0 %a(register)
-00000101 aaaa0000 00000000 00000000
+00000110 aaaa0000 00000000 00000000
 # (31337_72551400437977, `Loads the lower four bytes of the time value and stores it to %a.`)
 
 time_1 %a(register)
-00000110 aaaa0000 00000000 00000000
+00000111 aaaa0000 00000000 00000000
 # (31337_68219187873304, `Loads the upper four bytes of the time value and stores it to %a.`)
 
 counter %a(register)
-00000111 aaaa0000 00000000 00000000
+00001000 aaaa0000 00000000 00000000
 # (31337_67376584796076, `Loads the counter value and stores it to %a.`)
-
 
 
 nand %a(register), %b(register), %c(register)

@@ -3,16 +3,16 @@ size = 255
 immutable_isa = true
 copy_solution_to_level = ["symphony_6_ram"]
 no_score = true
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 title = (31337_39122914366346, `Jumps`)
 dialogue = [
   (mentor_centered, (31337_57225943470132, `These are the [color=#ff9800]Modes[/color] of [color=#e49f44]Symphony[/color]:
 
 [center]
-[color=#ff9800]0[/color] IO  
-[color=#ff9800]1[/color] ALU 
+[color=#ff9800]0[/color] IO
+[color=#ff9800]1[/color] ALU
 [color=#ff9800]2[/color] JUMP
-[color=#ff9800]3[/color] RAM 
+[color=#ff9800]3[/color] RAM
 [/center]
 
 In this level we implement the JUMP mode. As always the instruction encoding is as follows:
@@ -22,9 +22,9 @@ Imm bit [color=#9966ff]1[/color]: [color=#bbbbbb]0[/color][color=#ff9800]MM[/col
 
 [center]
 [color=#ff9800]M[/color] = Mode                [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode              [color=#66ff99]A[/color] = Register A          
-[color=#9966ff]0[/color]/[color=#9966ff]1[/color] = Immediate mode    [color=#66ccff]B[/color] = Register B          
-[color=#bbbbbb]0[/color] = Unused / zero       [color=#66ccff]I[/color] = Immediate value     
+[color=#ff6680]O[/color] = Opcode              [color=#66ff99]A[/color] = Register A
+[color=#9966ff]0[/color]/[color=#9966ff]1[/color] = Immediate mode    [color=#66ccff]B[/color] = Register B
+[color=#bbbbbb]0[/color] = Unused / zero       [color=#66ccff]I[/color] = Immediate value
 [/center]
 
 In JUMP mode, the value in the register specified by [color=#66ff99]register A[/color] are the flags and should be compared with the condition, which is the [color=#ff6680]opcode[/color]. To compare them, use the "cond" custom component you built earlier.

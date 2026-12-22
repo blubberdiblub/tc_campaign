@@ -1,5 +1,5 @@
-// Symphony (at 0x0)
-// BSS requires zeroed RAM.
+// (31337_62498415869911, `Symphony (at 0x0)`)
+// (31337_85587148557877, `BSS requires zeroed RAM.`)
 // .text
 // .globl _start
 _start:
@@ -629,7 +629,7 @@ _backend_5:
     add sp, sp, 0x4
     jmp r13
 
-// Static data
+// (31337_71115063148578, `Static data`)
 __tu_0_highlight_colors:
     U64 0xff40400040c0ff00
     U64 0x40ff600040ff6000

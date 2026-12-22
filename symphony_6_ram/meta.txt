@@ -3,7 +3,7 @@ size = 255
 immutable_isa = true
 no_score = true
 copy_solution_to_level = ["symphony_7_ssd"]
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 title = (31337_41276257356528, `RAM`)
 dialogue = [
   (mentor_centered, (31337_69462908463194, `In this level we add loading from and storing to the same memory that is used for the program. We want to be able to read and write 32-bit words, 16-bit words and 8-bit bytes, so add 3 extra load ports and 3 store ports to the RAM component.
@@ -12,10 +12,10 @@ Insert the newly provided port components in between the 'Instructions' load por
   (mentor_centered, (31337_73426457129430, `Once again, these are the [color=#ff9800]Modes[/color] of [color=#e49f44]Symphony[/color]:
 
 [center]
-[color=#ff9800]0[/color] IO  
-[color=#ff9800]1[/color] ALU 
+[color=#ff9800]0[/color] IO
+[color=#ff9800]1[/color] ALU
 [color=#ff9800]2[/color] JUMP
-[color=#ff9800]3[/color] RAM 
+[color=#ff9800]3[/color] RAM
 [/center]
 
 And the encoding looks like this:
@@ -26,18 +26,18 @@ Bit [color=#9966ff]1[/color]: [color=#bbbbbb]0[/color][color=#ff9800]MM[/color][
 
 [center]
 [color=#ff9800]M[/color] = Mode                [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode              [color=#66ff99]A[/color] = Register A          
-[color=#9966ff]0[/color]/[color=#9966ff]1[/color] = Immediate mode    [color=#66ccff]B[/color] = Register B          
-[color=#bbbbbb]0[/color] = Unused / zero       [color=#66ccff]I[/color] = Immediate value     
+[color=#ff6680]O[/color] = Opcode              [color=#66ff99]A[/color] = Register A
+[color=#9966ff]0[/color]/[color=#9966ff]1[/color] = Immediate mode    [color=#66ccff]B[/color] = Register B
+[color=#bbbbbb]0[/color] = Unused / zero       [color=#66ccff]I[/color] = Immediate value
 [/center]
 `)),
-  (mentor_centered, (31337_65386575947998, `In this level we implement the RAM mode. For now, there are six [color=#ff6680]opcodes[/color] in this mode:
+  (mentor_centered, (31337_65386575947998, `In this level we implement the memory mode. For now, there are six [color=#ff6680]opcodes[/color] in this mode:
 [center]
-[color=#ff6680]0[/color] load_8 
+[color=#ff6680]0[/color] load_8
 [color=#ff6680]1[/color] load_16
 [color=#ff6680]2[/color] load_32
 [color=#ff6680]3[/color] [color=#bbbbbb]reserved[/color]
-[color=#ff6680]4[/color] store_8 
+[color=#ff6680]4[/color] store_8
 [color=#ff6680]5[/color] store_16
 [color=#ff6680]6[/color] store_32
 [color=#ff6680]7[/color] [color=#bbbbbb]reserved[/color]

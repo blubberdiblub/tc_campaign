@@ -1,0 +1,33 @@
+kind = combinational
+hint_kind = combinational
+size = 48
+copy_solution_to_foundry = "Symphony/ALU"
+copy_solution_to_level = ["symphony_fast_alu"]
+background = 6
+title = (31337_59150990933798, `Efficient Symphony ALU`)
+dialogue = [
+  (mentor_centered, (31337_11422052055119, `Remake the Symphony ALU with a max delay of 142.
+
+Instructions:
+
+[color=#87a8c8]0 NAND
+1 OR
+2 AND
+3 NOR
+4 ADD
+5 SUB
+6 XOR
+7 LSL
+8 LSR
+9 ASR
+10 CMP[/color]
+
+The cmp operation is the one you already created a custom component for in the previous level.`)),
+  (mentor_centered, (31337_14124125060089, `The game saves all the best scores for each component. Click on components in the critical path and make sure you select the score with the lowest delay instead of one with the lowest energy or gate score.
+
+After clicking on a component you will see this dropdown in the bottom panel if there are multiple scores available:
+[center][image="select_score.png"][/center]
+`)),
+]
+shared_save_level = "symphony_alu"
+max_delay = 142

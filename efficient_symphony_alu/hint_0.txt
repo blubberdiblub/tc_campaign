@@ -1,0 +1,3 @@
+[text text=(31337_46846131431136, `Here we have a straight forward implementation of the Symphony ALU`) y=-50]
+[text text=(31337_57738605995954, `Notice SUB, implemented as A ADD (NEG B), is in the critical path`) y=0]
+[text text=(31337_19905913899843, `We just need to figure out how to implement it with less delay`) y=50]

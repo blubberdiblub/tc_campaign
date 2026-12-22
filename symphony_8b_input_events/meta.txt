@@ -5,7 +5,7 @@ no_score = true
 unlocks_components = [com_input_event, com_push_button]
 copy_solution_to_level = ["symphony_8c_time"]
 unlocks_pages = ["Circuits/Input events"]
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 title = (31337_62398469282541, `Input events`)
 dialogue = [
   (mentor_centered, (31337_78815436348546, `This level adds the "Input events" component, place it on top of the screen. This component allows Symphony to capture keyboard and mouse input.`)),

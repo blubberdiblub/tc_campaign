@@ -1,14 +1,13 @@
 
 def get_input(cycle: Int) Input {
     var x = cycle
-    x ^= x << 7
-    x ^= x >> 9
-    x ^= x << 8
+    x ^= x >> 2
+    x ^= x << 1
 
     let input = Input {
-        select: U1 (x >> 16),
-        a: U1 x,
-        b: U1 (x >> 8),
+        select: U1 (x >> 2),
+        a: U1 (x>>1),
+        b: U1 x,
     }
 
     ui_set_text("table[0][1]", input.select == 0 ? "[F]" : "[T]")
@@ -41,7 +40,7 @@ def check_output(cycle: Int, input: Input, output: Output) TestResult {
     ui_set_text("table[5][1]", output.output == 0 ? "[F]" : "[T]")
 
     if output.output == correct {
-        if cycle == 0xff {
+        if cycle == 0x7 {
             return win
         }
     } else {

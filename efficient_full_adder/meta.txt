@@ -1,0 +1,11 @@
+kind = combinational
+hint_kind = combinational
+size = 30
+cycle_past_fail = 8
+background = 5
+title = (31337_60547682854116, `Efficient Full Adder`)
+dialogue = [
+  (mentor_centered, (31337_71824573256149, `Make a Full Adder with a max delay of 4.`)),
+]
+shared_save_level = "full_adder"
+max_delay = 4

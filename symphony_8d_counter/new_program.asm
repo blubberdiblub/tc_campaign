@@ -8,7 +8,7 @@
 */
 
 counter r2
-counter r2 ; test counter instruction
+counter r2 // (31337_58280135280745, `test counter instruction`)
 
 ; sprite_empty
 add r1, zr, 0

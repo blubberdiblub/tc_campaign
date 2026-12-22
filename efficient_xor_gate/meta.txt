@@ -1,0 +1,10 @@
+kind = combinational
+hint_kind = combinational
+size = 30
+cycle_past_fail = 4
+title = (31337_13559233876059, `Efficient XOR Gate`)
+dialogue = [
+  (mentor_centered, (31337_13001025183297, `Next we need to reduce the delay of Symphony. In order to do that, we must first reduce the delay of some of the components it depends on. Make a XOR gate with a max delay of 2.`)),
+]
+shared_save_level = "xor_gate"
+max_delay = 2

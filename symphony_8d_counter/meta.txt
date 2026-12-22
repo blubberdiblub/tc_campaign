@@ -3,7 +3,7 @@ size = 255
 immutable_isa = true
 no_score = true
 copy_solution_to_level = ["symphony_9_aliases"]
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 title = (31337_81803776592180, `Counter value`)
 dialogue = [
   (mentor_centered, (31337_47197846748169, `In this level we add an instuction that lets us read the counter. This is the updated list of IO instructions:

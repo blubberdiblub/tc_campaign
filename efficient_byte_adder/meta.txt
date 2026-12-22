@@ -1,0 +1,13 @@
+kind = combinational
+hint_kind = combinational
+size = 55
+background = 5
+title = (31337_86469135731276, `Efficient Adding Bytes`)
+dialogue = [
+  (mentor_centered, (31337_20654451343507, `Make an adder with a max delay of 33.`)),
+]
+post_mortem = [
+  (mentor_centered, (31337_65154925823711, `Component scores scale with the bit width of components. So the reductions you made to the cost of the 8 bit adder will carry over to the 32 bit adder we need for Symphony.`)),
+]
+shared_save_level = "byte_adder"
+max_delay = 33

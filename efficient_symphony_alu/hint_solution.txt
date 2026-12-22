@@ -1,0 +1,2 @@
+[text text=(31337_29460925542442, `NEG (negation) is just NOT and then adding 1`) y=-25]
+[text text=(31337_80787938003183, `It is fast to NOT all the bits and adding 1 can already be done using the "Carry in" of the adder`) y=25]

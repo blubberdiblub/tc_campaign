@@ -1,7 +1,7 @@
 kind = sequential
 size = 255
 immutable_isa = true
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 copy_solution_to_level = ["symphony_11_functions"]
 no_score = true
 title = (31337_29798404581087, `Stack`)
@@ -13,8 +13,8 @@ dialogue = [
 [/left]
 You can think of the stack data structure like a physical stack of plates in a busy restaurant. The dishwasher will [color=#66ccff]push[/color] plates on top of the stack and the chef will [color=#66ccff]pop[/color] them off.
 
-Read the input in this level to get the next operation. 
-A non-0 input is a push, in this case store the value so it can be popped later. 
+Read the input in this level to get the next operation.
+A non-0 input is a push, in this case store the value so it can be popped later.
 A 0 value is pop, remove and output the last number you stored.
 `))
 ]

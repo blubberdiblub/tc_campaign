@@ -3,7 +3,7 @@ no_score = true
 size = 255
 copy_solution_to_level = ["symphony_4_immediates"]
 immutable_isa = true
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 title = (31337_78613176066303, `Integrating ALU`)
 dialogue = [
   (mentor_centered, (31337_13069282666558, `Add the ALU you built in the previous level to the circuit. The operation of each instruction is encoded in the [color=#ff6680]Opcode[/color].
@@ -12,8 +12,8 @@ dialogue = [
 
 [center]
 [color=#ff9800]M[/color] = Mode             [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A           
-[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B           
+[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A
+[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B
 [/center]
 `))
 ]

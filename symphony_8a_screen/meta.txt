@@ -5,7 +5,7 @@ no_score = true
 unlocks_components = [com_screen]
 copy_solution_to_level = ["symphony_8b_input_events"]
 unlocks_pages = ["Circuits/The screen"]
-shared_data_folder = "symphony"
+shared_campaign_folder = "symphony"
 title = (31337_10019689483566, `Screen`)
 dialogue = [
   (mentor_centered, (31337_88213482472896, `This level adds a screen component and a new IO instruction. This is the updated list of IO instructions:

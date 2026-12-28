@@ -14,23 +14,23 @@ Again, this is how instructions are encoded:
 
 [center]
 [color=#ff9800]M[/color] = Mode             [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A
-[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B
+[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A           
+[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B           
 [/center]
 
 
 Just like with [color=#e49f44]Overture[/color] there are 4 modes:
 
-0 IO
-1 ALU
+0 IO  
+1 ALU 
 2 JUMP
-3 RAM
+3 RAM 
 
 However, in this level you only have to worry about IO and ALU mode. When in ALU mode, execute the NAND instruction as in the previous level. When in IO mode, execute one of the following instructions, based on the opcode:
 
-0 nop (Do nothing)
+0 nop (Do nothing)                            
 1 in  (Send input to the [color=#ffe666]destination register[/color])
-2 out (Send [color=#66ccff]argument B[/color] to output)
+2 out (Send [color=#66ccff]argument B[/color] to output)             
 
 
 `))

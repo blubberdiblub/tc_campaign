@@ -13,9 +13,9 @@ Imm bit [color=#9966ff]1[/color]: [color=#bbbbbb]0[/color][color=#ff9800]MM[/col
 
 [center]
 [color=#ff9800]M[/color] = Mode                [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode              [color=#66ff99]A[/color] = Register A
-[color=#9966ff]0[/color]/[color=#9966ff]1[/color] = Immediate mode    [color=#66ccff]B[/color] = Register B
-[color=#bbbbbb]0[/color] = Unused / zero       [color=#66ccff]I[/color] = Immediate value
+[color=#ff6680]O[/color] = Opcode              [color=#66ff99]A[/color] = Register A          
+[color=#9966ff]0[/color]/[color=#9966ff]1[/color] = Immediate mode    [color=#66ccff]B[/color] = Register B          
+[color=#bbbbbb]0[/color] = Unused / zero       [color=#66ccff]I[/color] = Immediate value     
 [/center]
 
 `)),

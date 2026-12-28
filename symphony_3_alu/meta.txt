@@ -12,8 +12,8 @@ dialogue = [
 
 [center]
 [color=#ff9800]M[/color] = Mode             [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A
-[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B
+[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A           
+[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B           
 [/center]
 `))
 ]

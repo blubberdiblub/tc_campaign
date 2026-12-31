@@ -43,8 +43,8 @@ This is how the instructions are encoded:
 
 [center]
 [color=#ff9800]M[/color] = Mode             [color=#ffe666]D[/color] = Destination register
-[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A
-[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B
+[color=#ff6680]O[/color] = Opcode           [color=#66ff99]A[/color] = Operand A           
+[color=#bbbbbb]0[/color] = Unused / zero    [color=#66ccff]B[/color] = Operand B           
 [/center]
 
 Use the decoder to separate the destination and argument registers. Be careful: load and store ports accept the address in bytes, but each of the registers takes up 4 bytes. This means you need to provide the address of the register, not its index.

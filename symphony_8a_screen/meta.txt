@@ -10,12 +10,11 @@ title = (31337_10019689483566, `Screen`)
 dialogue = [
   (mentor_centered, (31337_88213482472896, `This level adds a screen component and a new IO instruction. This is the updated list of IO instructions:
 [left]
-
 [b]Index  Name       Operands      Description[/b]
-  0    nop        Do nothing
-  1    in         dest         Input
-  2    out        src_B        Output
-  3    screen     src_A, src_B Set screen setting
+  0    nop                      Do nothing
+  1    in         dest          Input
+  2    out        src_B         Output
+  3    screen     src_A, src_B  Set screen setting
 
 The screen has three inputs, "Enable", "Setting index" and "Value". When executing the [highlight]screen[/highlight] instruction, "Enable" pin should be [T], "Setting index" should be the first operand and "Value" the second operand.
 `)),

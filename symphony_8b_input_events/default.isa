@@ -25,7 +25,7 @@ flags 1111
 
 nop
 00000000 00000000 00000000 00000000
-# (31337_88272577071256, `Does nothing.`)
+# (31337_71072332861445, `Does nothing.`)
 
 in %a(register)
 00000001 aaaa0000 00000000 00000000
@@ -45,19 +45,19 @@ screen %a(register), %b(register)
 
 screen %a(register), %b:U16(immediate)
 00010011 0000aaaa bbbbbbbb bbbbbbbb
-# (31337_12835125621741, `Stores the value of %b in screen setting %a.`)
+# (31337_39857449355186, `Stores the value of %b in screen setting %a.`)
 
 read_event %a(register)
 00000100 aaaa0000 00000000 00000000
-# (31337_29114039371917, `Loads event value and stores it to %a.`)
+# (31337_76572238832211, `Loads event value and stores it to %a.`)
 
 set_events %a(register)
 00000101 00000000 0000aaaa 00000000
-# (31337_88631928065149, `Set event setting to %a.`)
+# (31337_60736805034297, `Sets event settings to %a.`)
 
 set_events %a:U16(immediate)
 00010101 00000000 aaaaaaaa aaaaaaaa
-# (31337_44193531411401, `Set event settings %a.`)
+# (31337_60736805034297, `Sets event settings to %a.`)
 
 time_0 %a(register)
 00000110 aaaa0000 00000000 00000000
@@ -110,7 +110,7 @@ lsr %a(register), %b(register), %c(register)
 
 asr %a(register), %b(register), %c(register)
 00101001 aaaabbbb 0000cccc 00000000
-# (31337_42626144645228, `Arithmetic shift right %b by %c and stores the result in %a.`)
+# (31337_42626144645228, `Arithmetic shifts right %b by %c and stores the result in %a.`)
 
 cmp %a(register), %b(register)
 00101010 1111aaaa 0000bbbb 00000000
@@ -119,47 +119,47 @@ cmp %a(register), %b(register)
 
 nand %a(register), %b(register), %c:U16(immediate | label)
 00110000 aaaabbbb cccccccc cccccccc
-# (31337_75302656449127, `NAND %b and %c and stores the result in %a.`)
+# (31337_86705346481666, `NAND %b and %c and stores the result in %a.`)
 
 or %a(register), %b(register), %c:U16(immediate | label)
 00110001 aaaabbbb cccccccc cccccccc
-# (31337_30574433901064, `OR %b and %c and stores the result in %a.`)
+# (31337_40732211165530, `OR %b and %c and stores the result in %a.`)
 
 nor %a(register), %b(register), %c:U16(immediate | label)
 00110011 aaaabbbb cccccccc cccccccc
-# (31337_46087142860391, `NOR %b and %c and stores the result in %a.`)
+# (31337_37333076617857, `NOR %b and %c and stores the result in %a.`)
 
 and %a(register), %b(register), %c:U16(immediate | label)
 00110010 aaaabbbb cccccccc cccccccc
-# (31337_86713121915282, `AND %b and %c and stores the result in %a.`)
+# (31337_85679146831122, `AND %b and %c and stores the result in %a.`)
 
 add %a(register), %b(register), %c:U16(immediate | label)
 00110100 aaaabbbb cccccccc cccccccc
-# (31337_23349431010010, `ADD %b and %c and stores the result in %a.`)
+# (31337_51030225266712, `ADD %b and %c and stores the result in %a.`)
 
 sub %a(register), %b(register), %c:U16(immediate | label)
 00110101 aaaabbbb cccccccc cccccccc
-# (31337_67495552371225, `SUB %b and %c and stores the result in %a.`)
+# (31337_28652904157569, `SUB %b and %c and stores the result in %a.`)
 
 xor %a(register), %b(register), %c:U16(immediate | label)
 00110110 aaaabbbb cccccccc cccccccc
-# (31337_66785854415645, `XOR %b and %c and stores the result in %a.`)
+# (31337_46967848572964, `XOR %b and %c and stores the result in %a.`)
 
 lsl %a(register), %b(register), %c:U16(immediate | label)
 00110111 aaaabbbb cccccccc cccccccc
-# (31337_54577249258785, `Logical shifts left %b by %c and stores the result in %a.`)
+# (31337_13576771671264, `Logical shifts left %b by %c and stores the result in %a.`)
 
 lsr %a(register), %b(register), %c:U16(immediate | label)
 00111000 aaaabbbb cccccccc cccccccc
-# (31337_16685334571248, `Logical shifts right %b by %c and stores the result in %a.`)
+# (31337_67019902294705, `Logical shifts right %b by %c and stores the result in %a.`)
 
 asr %a(register), %b(register), %c:U16(immediate | label)
 00111001 aaaabbbb cccccccc cccccccc
-# (31337_55551510150818, `Arithmetic shifts right %b and %c and stores the result in %a.`)
+# (31337_42626144645228, `Arithmetic shifts right %b by %c and stores the result in %a.`)
 
 cmp %a(register), %b:U16(immediate)
 00111010 1111aaaa bbbbbbbb bbbbbbbb
-# (31337_37102964808364, `Compares %a and %b and stores the result in the 'flags' register.`)
+# (31337_54565380946620, `Compares %a and %b and stores the result in the 'flags' register.`)
 
 
 jmp %a(register)
@@ -169,7 +169,7 @@ jmp %a(register)
 
 jmp %a:U16(immediate | label)
 01011000 00001111 aaaaaaaa aaaaaaaa
-# (31337_90876214388280, `Jumps to %a.`)
+# (31337_74148826866592, `Jumps to %a.`)
 
 je %a:U16(immediate | label)
 01010001 00001111 aaaaaaaa aaaaaaaa
@@ -282,7 +282,7 @@ pstore [%adr:U16(immediate)], %value(register)
 
 mov %a(register), %b(register)
 00100001 aaaa0000 0000bbbb 00000000
-# (31337_53941960758392, `Moves a value to %a from %b.`)
+# (31337_11603603520594, `Moves a value to %a from %b.`)
 
 mov %a(register), %b:U16(immediate)
 00110001 aaaa0000 bbbbbbbb bbbbbbbb

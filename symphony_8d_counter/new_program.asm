@@ -267,7 +267,7 @@ call drawing_clear_tile
 mov r5, 0
 mov r6, 0
 
-lsl r9, r4, 3 ; (31337_64851396075477, `2 * instruction size = 8`)
+lsl r9, r4, 3 ; (31337_36791496238134, `2 * instruction length = 8`)
 add r9, r9, timer_robot_direction_jump_table
 jmp r9
 

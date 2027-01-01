@@ -8,19 +8,18 @@ title = (31337_71902120982324, `Symphony ALU`)
 dialogue = [
   (mentor_centered, (31337_52048822283735, `This is a copy of the Overture ALU. Time to upgrade it to 32 bits and a few new instructions.
 
-Instructions:
+Instructions:[color=#87a8c8]
+0 NAND
+1 OR  
+2 AND 
+3 NOR 
+4 ADD 
+5 SUB 
+6 XOR 
+7 LSL 
+8 LSR 
+9 ASR 
+10 CMP  [/color]
 
-[color=#87a8c8]0 NAND
-1 OR
-2 AND
-3 NOR
-4 ADD
-5 SUB
-6 XOR
-7 LSL
-8 LSR
-9 ASR
-10 CMP[/color]
-
-The cmp operation is the one you already created a custom component for in the previous level.`))
+The CMP operation is the one you already created a custom component for in the previous level.`))
 ]

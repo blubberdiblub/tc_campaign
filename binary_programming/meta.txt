@@ -22,7 +22,7 @@ The four modes are as follows:
 [color=#ff9800]11[/color] Condition
 
 [b][color=#ff9800]00[/color] Immediate mode[/b]
-This mode moves a consstant to r0. [color=#ff6680]Data[/color] is interpreted as the constant.
+This mode moves a constant to r0. [color=#ff6680]Data[/color] is interpreted as the constant.
 
 [b][color=#ff9800]01[/color] ALU[/b]
 This mode computes an instruction on r1 and r2 and stores the result in r3. The right most three bits of [color=#ff6680]data[/color] selects the instruction:

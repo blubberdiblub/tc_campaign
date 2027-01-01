@@ -12,19 +12,19 @@ dialogue = [
   (mentor_centered, (31337_35908986398119, `We need two new IO instructions to use this component, this is the updated list:
 [left]
 
-[b]Index  Name       Operands      Description[/b]
-  0    nop        Do nothing
-  1    in         dest         Input
-  2    out        src_B        Output
-  3    screen     src_A, src_B Set screen setting
-  4    read_event dest         Read event value
-  5    set_events src_B        Set event mode
+[b]Index  Name        Operands      Description[/b]
+  0    nop                       Do nothing
+  1    in          dest          Input
+  2    out         src_B         Output
+  3    screen      src_A, src_B  Set screen setting
+  4    read_event  dest          Read event value
+  5    set_events  src_B         Set event mode
 
 [b]read_event[/b]
-The event component has two output pins, "Event type" (8 bit) and "Event value" (24 bits). Concatenate them into a single 32 bit value (the concatenate component is good for this), like so:
+The event component has two output pins, "Event type" (8 bit) and "Event data" (24 bits). Concatenate them into a single 32 bit value (the concatenate component is good for this), like so:
 T = Type
-V = Value
-[highlight]TTTTTTTT VVVVVVVV VVVVVVVV VVVVVVVV[/highlight]
+D = Data
+[highlight]TTTTTTTT DDDDDDDD DDDDDDDD DDDDDDDD[/highlight]
 
 Store the result in the [highlight]dest[/highlight] operand.
 

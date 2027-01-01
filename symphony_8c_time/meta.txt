@@ -11,8 +11,8 @@ dialogue = [
   (mentor_centered, (31337_69610147960263, `In this level we add two IO instructions for reading time. This is the updated list of IO instructions:
 [left]
 
-[b]Index  Name       Operands      Description[/b]
-  0    nop        Do nothing
+[b]Index  Name       Operands     Description[/b]
+  0    nop                     Do nothing
   1    in         dest         Input
   2    out        src_B        Output
   3    screen     src_A, src_B Set screen setting

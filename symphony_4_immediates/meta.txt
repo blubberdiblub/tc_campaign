@@ -20,6 +20,5 @@ Imm bit [color=#9966ff]1[/color]: [color=#bbbbbb]0[/color][color=#ff9800]MM[/col
 
 `)),
   (mentor_centered, (31337_74993560224545, `Update the architecture to look like this diagram:
-
 [image="symphony_diagram_2.png"]`))
 ]

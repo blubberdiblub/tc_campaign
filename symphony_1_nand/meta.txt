@@ -30,7 +30,7 @@ Most instructions take 2 arguments and produce 1 result (like ADD, OR etc).
 13 r13
 14 sp
 15 flags
-[center]
+[/center]
 
 "zr" will always produce 0 when read, so any write to "zr" will be discarded, we can use this to simplify our hardware. "sp" and "flags" are normal registers that just happen to have different names. They will be reserved for special purposes later.
 

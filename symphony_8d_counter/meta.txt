@@ -9,8 +9,8 @@ dialogue = [
   (mentor_centered, (31337_47197846748169, `In this level we add an instuction that lets us read the counter. This is the updated list of IO instructions:
 [left]
 
-[b]Index  Name       Operands      Description[/b]
-  0    nop        Do nothing
+[b]Index  Name       Operands     Description[/b]
+  0    nop                     Do nothing
   1    in         dest         Input
   2    out        src_B        Output
   3    screen     src_A, src_B Set screen setting

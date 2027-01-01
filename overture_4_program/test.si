@@ -24,7 +24,7 @@ def check_output(cycle: Int, input: Input, output: Output) TestResult {
 
     if get_memory("Count") != cycle + 1 {
         let expected_value = cycle + 1
-        set_error((31337_73023200204536, `Counter should have value {expected_value}.`))
+        set_error((31337_24524168624111, `Counter memory should be {expected_value}.`))
         return fail
     }
 
